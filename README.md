@@ -16,6 +16,7 @@ npm run preview  # preview the production build locally
 ## Customising
 
 - `src/data/profile.js`: name, title, about text, skills and contact links
+- `src/data/resume.js`: experience, education, coding profiles, achievements and responsibilities
 - `src/data/projects.js`: the project cards
 - `src/components/`: page sections
 - `src/index.css`: all styling and colour variables
