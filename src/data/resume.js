@@ -3,7 +3,7 @@ export const experience = [
   {
     company: 'Morgan Stanley',
     role: 'Technology Analyst (full time)',
-    location: '',
+    location: 'Mumbai, Maharashtra',
     dates: 'Aug 2024 – Present',
     tags: ['Java', 'Spring Boot', 'Angular', 'SQL Server', 'Message Queues'],
   },
