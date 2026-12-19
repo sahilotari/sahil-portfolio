@@ -13,8 +13,9 @@ import Footer from './components/Footer.jsx'
 export default function App() {
   return (
     <>
+      <a className="skip" href="#main">Skip to content</a>
       <Navbar />
-      <main>
+      <main id="main" tabIndex={-1}>
         <Hero />
         <About />
         <Experience />

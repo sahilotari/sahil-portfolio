@@ -1,7 +1,7 @@
 // Small illustrations for the featured projects, chosen by the `art` field in projects.js.
 const art = {
   blocks: (
-    <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMax meet" aria-hidden="true" style={{ background: '#ffd9e4' }}>
       <rect width="320" height="190" fill="#ffd9e4" />
       <ellipse cx="166" cy="168" rx="128" ry="11" fill="#eeb4c6" />
       <g stroke="#17130c" strokeWidth="3" strokeLinejoin="round">
@@ -23,7 +23,7 @@ const art = {
     </svg>
   ),
   compress: (
-    <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMax meet" aria-hidden="true" style={{ background: '#cfe8ff' }}>
       <rect width="320" height="190" fill="#cfe8ff" />
       <g stroke="#17130c" strokeWidth="3" strokeLinejoin="round">
         <path d="M44 24H112L136 48V166H44Z" fill="#fff" />
@@ -40,7 +40,7 @@ const art = {
     </svg>
   ),
   chat: (
-    <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <svg viewBox="0 0 320 190" preserveAspectRatio="xMidYMax meet" aria-hidden="true" style={{ background: '#d8f0c2' }}>
       <rect width="320" height="190" fill="#d8f0c2" />
       <path d="M0 160Q80 144 160 158T320 152V190H0Z" fill="#8a5a34" />
       <g stroke="#17130c" strokeWidth="3" strokeLinejoin="round" strokeLinecap="round">
