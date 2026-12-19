@@ -3,20 +3,15 @@ import { profile } from '../data/profile.js'
 export default function Contact() {
   const { github, email, linkedin } = profile.links
   return (
-    <section id="contact">
-      <h2 className="section-title">Contact</h2>
-      <p>Want to work together or just say hi? Reach out:</p>
-      <ul className="contact-links">
-        {email && (
-          <li><a href={`mailto:${email}`}>{email}</a></li>
-        )}
-        {github && (
-          <li><a href={github} target="_blank" rel="noreferrer">GitHub</a></li>
-        )}
-        {linkedin && (
-          <li><a href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
-        )}
-      </ul>
+    <section id="contact" className="band contact">
+      <div className="wrap">
+        <h2>Want to work together, or just say hi?</h2>
+        <div className="actions">
+          {email && <a className="button" href={`mailto:${email}`}>{email}</a>}
+          {linkedin && <a className="button" href={linkedin} target="_blank" rel="noreferrer">LinkedIn</a>}
+          {github && <a className="button" href={github} target="_blank" rel="noreferrer">GitHub</a>}
+        </div>
+      </div>
     </section>
   )
 }
